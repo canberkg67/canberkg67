@@ -5,6 +5,8 @@ Web Developer | Full Stack
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Profile-blue?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/canberk-girgin)
 
+[![Kişisel Web Sitem](https://img.shields.io/badge/Website-GitHub%20Pages-blue?style=for-the-badge)](https://canberkg67.github.io/homepage/)
+
 ### Tech Stack:
 **Front-End:**
 - ![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white)
